@@ -61,7 +61,6 @@ La celda 1.0 del notebook descarga el dataset con `kagglehub` y lo copia a `data
 
 ## Resultados
 
-> **Completar con los valores obtenidos al ejecutar el notebook** (conjunto de prueba).
 
 | Tarea | Mejor modelo | Accuracy | F1 macro |
 |---|---|---|---|
@@ -70,11 +69,7 @@ La celda 1.0 del notebook descarga el dataset con `kagglehub` y lo copia a `data
 
 ## Conclusiones
 
-> **Completar con los resultados reales antes de entregar.** Texto base:
 
 Se aplicó minería de textos con representación TF-IDF y tres clasificadores (Regresión Logística, LinearSVC y Multinomial Naive Bayes) sobre 908 reseñas únicas de productos Amazon. Para la clasificación de **sentimiento**, el mejor modelo fue **[modelo]**, con accuracy de **[x]** y F1 macro de **[y]**; para la **familia de producto**, **[modelo]** alcanzó accuracy de **[x]** y F1 macro de **[y]**. El fuerte desbalance de clases hace que la accuracy por sí sola sea engañosa, y las clases minoritarias (neutral, negativo y Accesorios) presentan menor desempeño. Como trabajo futuro se propone ampliar el corpus con el conjunto completo de Datafiniti (más de 34 000 reseñas), balancear las clases, probar embeddings o modelos Transformer preentrenados y desarrollar una interfaz sencilla para usuarios de negocio.
 
-## Licencia
 
-- **Código:** [elegir: p. ej., MIT]. Si eliges MIT, agrega un archivo `LICENSE` en la raíz del repositorio.
-- **Datos:** el dataset pertenece a Datafiniti y se redistribuye según los términos indicados en su página de Kaggle; revísalos antes de publicar el CSV en el repositorio.
